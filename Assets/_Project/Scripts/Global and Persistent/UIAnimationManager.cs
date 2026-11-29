@@ -25,6 +25,7 @@ public class UIAnimationManager : MonoBehaviour
     }
 
     // The MenCoOrdinator.LoadMainGame calls this method.
+    // Play Fade out animation
     public IEnumerator PlayFadeOut()
     {
         if (transitionAnimator == null)
@@ -34,6 +35,7 @@ public class UIAnimationManager : MonoBehaviour
         transitionAnimator.SetTrigger(FadeOutHash);
 
         // Wait until the Animator actually enters the target state
+        LogHandler.Log("Wait until animator enters the target state");
         // Replace "EndStateName" with the exact state name in your Animator controller
         yield return null;
         while (!transitionAnimator.IsInTransition(0) &&
@@ -43,11 +45,13 @@ public class UIAnimationManager : MonoBehaviour
         }
 
         // Wait through any transition blend into the state
+        LogHandler.Log("Waiting through any transition blend into the state");
         while (transitionAnimator.IsInTransition(0))
         {
             yield return null;
         }
 
+        LogHandler.Log("Wait until fade clip ends(?)");
         float clipLength = transitionAnimator.GetCurrentAnimatorStateInfo(0).length;
         if (clipLength > 0f)
         {

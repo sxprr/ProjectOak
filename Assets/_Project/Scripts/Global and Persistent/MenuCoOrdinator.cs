@@ -37,10 +37,10 @@ public class MenuCoordinator : MonoBehaviour
 
     public void LoadMainGame()
     {
+        StartCoroutine(LoadLevelRoutine(1));
         LogHandler.Log("Loading into Main Game Scene");
 
         Time.timeScale = 1f;
-        StartCoroutine(LoadLevelRoutine(1));
 
         SoundManager.Instance.PlayGameMusicConcurrently();
 
@@ -48,11 +48,11 @@ public class MenuCoordinator : MonoBehaviour
 
     public void LoadMenu()
     {
+        StartCoroutine(LoadLevelRoutine(0));
         mainMenuPanel.SetActive(true);
         LogHandler.Log("Loading into Main Menu Scene");
 
         Time.timeScale = 1f;
-        StartCoroutine(LoadLevelRoutine(0));
     }
 
     public void QuitGame()

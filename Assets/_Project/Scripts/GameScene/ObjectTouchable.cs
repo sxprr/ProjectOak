@@ -47,8 +47,6 @@ public class ObjectTouchable : MonoBehaviour
     // METHOD THAT LISTENS TO onSense.Invoke()
     public void ItemFlash()
     {
-        //this is supposed to run on ANY object that has this script attached.
-        //that's not happening.
 
         if (senseParticles == null)
         {
