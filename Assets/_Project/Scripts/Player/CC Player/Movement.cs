@@ -53,6 +53,9 @@ namespace GlobalAndPersistent
         [SerializeField] private float senseRegenRate = 15f;   // Speed at which it recharges
         [SerializeField] private float senseDrainRate = 50f;   // Speed at which it drains when activated
 
+        bool wasPaused;
+        int framesToSkip;
+
         private bool isDischarging;
 
         // Start is called before the first frame update
@@ -94,7 +97,26 @@ namespace GlobalAndPersistent
         void UpdateMouseLook()
         {
             //If the game is paused, exit mouse movement functionality.
-            if (GameManager.Instance.IsPaused) return;
+            if (GameManager.Instance.IsPaused)
+            {
+                wasPaused = true;
+                return;
+            }
+
+            // Just resumed: wipe smoothing state and ignore the first couple of frames
+            if (wasPaused)
+            {
+                wasPaused = false;
+                currentMouseDelta = Vector2.zero;
+                currentMouseDeltaVelocity = Vector2.zero;
+                framesToSkip = 2;
+            }
+
+            if (framesToSkip > 0)
+            {
+                framesToSkip--;
+                return;
+            }
 
             Vector2 targetMouseDelta = new Vector2(
             Input.GetAxis("Mouse X"),
