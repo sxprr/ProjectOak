@@ -191,8 +191,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -15153,8 +15153,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -15343,6 +15343,22 @@ PrefabInstance:
     - target: {fileID: 6180931248795470592, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Center.z
       value: 0.032958984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 2043890361}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
@@ -66194,6 +66210,22 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 0.032958984
       objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 1957358186}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.19
+      objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
       value: 
@@ -92728,6 +92760,22 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 0.032958984
       objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 1642124968}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.19
+      objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
       value: 
@@ -92905,6 +92953,22 @@ PrefabInstance:
     - target: {fileID: 6180931248795470592, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Center.z
       value: 0.032958984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 1914753169}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 6778603165259643180, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: onVanish.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -103642,8 +103706,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -103969,6 +104033,22 @@ PrefabInstance:
     - target: {fileID: 6180931248795470592, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Center.z
       value: 0.032958984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 1508104996}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
@@ -106833,6 +106913,22 @@ PrefabInstance:
     - target: {fileID: 6180931248795470592, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Center.z
       value: 0.032958984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 74685207}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
@@ -140266,7 +140362,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1123840866}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4c9e41a55befbd144b56fbc1fa566082, type: 3}
   m_Name: 
@@ -140391,7 +140487,7 @@ MonoBehaviour:
       colorBlindnessType: 0
       colorBlindnessStrength: 1
   m_Resources: {fileID: 11400000, guid: d82512f9c8e5d4a4d938b575d47f88d4, type: 2}
-  m_ShowToolkit: 1
+  m_ShowToolkit: 0
   m_ShowCustomSorter: 1
   breakBeforeColorGrading: 0
   m_BeforeTransparentBundles: []
@@ -140414,6 +140510,18 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   priority: 0
+--- !u!114 &1123840879
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1123840866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7723eb71f64bd924f816fb004adf5e29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1131894982
 GameObject:
   m_ObjectHideFlags: 0
@@ -168702,7 +168810,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
-  m_Intensity: 0.7
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -179527,6 +179635,22 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 0.032958984
       objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 2013642936}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
+      objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
       value: 
@@ -187183,8 +187307,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -207244,8 +207368,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -228012,6 +228136,22 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 0.032958984
       objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 1346439926}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
+      objectReference: {fileID: 0}
     - target: {fileID: 6778603165259643180, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: onVanish.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -235823,6 +235963,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5140666290046104796, guid: 69427f1c51272cf42ae836d28c70b1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1123840877}
+    - targetCorrespondingSourceObject: {fileID: 5140666290046104796, guid: 69427f1c51272cf42ae836d28c70b1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1123840879}
   m_SourcePrefab: {fileID: 100100000, guid: 69427f1c51272cf42ae836d28c70b1de, type: 3}
 --- !u!1 &1834806946
 GameObject:
@@ -251160,8 +251303,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -256295,6 +256438,22 @@ PrefabInstance:
     - target: {fileID: 6180931248795470592, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Center.z
       value: 0.032958984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 11709869}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon
@@ -264113,8 +264272,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -269398,8 +269557,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9150943, g: 0.46265212, b: 0.16834284, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -269628,8 +269787,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 2
-  m_Color: {r: 0.9811321, g: 0.5156959, b: 0.11569952, a: 1}
-  m_Intensity: 0.7
+  m_Color: {r: 0.9339623, g: 0.51879424, b: 0.19824673, a: 1}
+  m_Intensity: 1.4
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -274879,6 +275038,22 @@ PrefabInstance:
     - target: {fileID: 6180931248795470592, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Center.z
       value: 0.032958984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.light
+      value: 
+      objectReference: {fileID: 861341186}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.ratio
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.rangeCurve.scalar
+      value: 2.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 6601532372602970850, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
+      propertyPath: LightsModule.intensityCurve.scalar
+      value: 1.19
       objectReference: {fileID: 0}
     - target: {fileID: 7484312895416560860, guid: 092573b2e660f4c4e863423c7acb5679, type: 3}
       propertyPath: m_Icon

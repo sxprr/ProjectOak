@@ -3,6 +3,8 @@ using UnityEngine.Events;
 
 namespace GlobalAndPersistent
 {
+
+    [DefaultExecutionOrder(1000)]
     public class Movement : MonoBehaviour
     {
         [Header("Control Values")]
@@ -90,6 +92,11 @@ namespace GlobalAndPersistent
         {
             MovePlayer();
             ManageStamina();
+        }
+
+        void LateUpdate()
+        {
+            //playerCamera.localEulerAngles = Vector3.right * cameraCap;
         }
 
 

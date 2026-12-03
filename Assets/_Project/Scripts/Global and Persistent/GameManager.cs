@@ -49,9 +49,6 @@ public class GameManager : MonoBehaviour
 
     private void Update()
     {
-
-
-
         if (IsGameOver) return;
 
         if (Input.GetKeyDown(KeyCode.Escape))
