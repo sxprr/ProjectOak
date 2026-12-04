@@ -89,6 +89,22 @@ public class SoundManager : MonoBehaviour
         source.Play();
     }
 
+    public void PauseBGM()
+    {
+        musicSourcePrimary.Pause();
+        musicSourceSecondary.Pause();
+
+        //Bug: Audiosource hasn't stopped
+
+        LogHandler.Log("");
+    }
+
+    public void ResumeBGM()
+    {
+        musicSourcePrimary.UnPause();
+        musicSourceSecondary.UnPause();
+    }
+
     // --- SFX & Jingle Controls ---
 
     public void PlayWalkingSFX()
@@ -129,6 +145,19 @@ public class SoundManager : MonoBehaviour
 
         jingleSource.PlayOneShot(clip);
         LogHandler.Log($"Played jingle '{clip.name}'");
+    }
+
+
+    private void OnEnable()
+    {
+        GameManager.Instance.OnGamePaused += PauseBGM;
+        GameManager.Instance.OnGameResumed += ResumeBGM;
+    }
+
+    private void OnDisable()
+    {
+        GameManager.Instance.OnGamePaused -= PauseBGM;
+        GameManager.Instance.OnGameResumed -= ResumeBGM;
     }
 }
 

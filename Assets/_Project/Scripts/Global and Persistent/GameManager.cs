@@ -60,6 +60,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
+
     public void TogglePause()
     {
         if (IsPaused)
@@ -68,6 +69,7 @@ public class GameManager : MonoBehaviour
             PauseGame();
     }
 
+    /// <summary>Pauses the Game.</summary>
     public void PauseGame()
     {
         Time.timeScale = 0f;
@@ -76,8 +78,10 @@ public class GameManager : MonoBehaviour
 
         OnGamePaused?.Invoke(); // Fires the event to all listening UI
         LogHandler.Log("<color=yellow>[GameManager]</color> Game paused.");
+
     }
 
+    /// <summary>Resumes the Game.</summary>
     public void ResumeGame()
     {
         Time.timeScale = 1f;
@@ -86,6 +90,7 @@ public class GameManager : MonoBehaviour
 
         OnGameResumed?.Invoke(); // Fires the event
         LogHandler.Log("<color=green>[GameManager]</color> Game resumed.");
+
     }
 
     public void TriggerGameOver()

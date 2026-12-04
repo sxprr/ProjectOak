@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.IO;
 using System.Runtime.CompilerServices;
 using UnityEngine;
@@ -5,48 +6,45 @@ using UnityEngine;
 
 public static class LogHandler
 {
-    private static string GetColor(string name)
+    private static readonly Dictionary<string, string> Tags = new Dictionary<string, string>();
+
+    // Builds "[ClassName]" once per file and caches it. Color markup is Editor-only.
+    private static string GetTag(string file)
     {
-        var hue = (uint)name.GetHashCode() / (float)uint.MaxValue;
-        var color = Color.HSVToRGB(hue, 0.6f, 1f);
-        return ColorUtility.ToHtmlStringRGB(color);
+        lock (Tags) // Debug.Log is thread-safe, so the cache should be too
+        {
+            if (Tags.TryGetValue(file, out var cached)) return cached;
+
+            var className = Path.GetFileNameWithoutExtension(file);
+
+            uint hash = 2166136261;
+            unchecked
+            {
+                foreach (char c in className)
+                    hash = (hash ^ c) * 16777619;
+            }
+
+#if UNITY_EDITOR
+            var hex = ColorUtility.ToHtmlStringRGB(
+                Color.HSVToRGB(hash / (float)uint.MaxValue, 0.6f, 1f));
+            var tag = $"<color=#{hex}><b>[{className}]</b></color>";
+#else
+            var tag = $"[{className}]";
+#endif
+            Tags[file] = tag;
+            return tag;
+        }
     }
 
-    [System.Diagnostics.Conditional("UNITY_EDITOR")]
-    // Overrides any normal debug.log with "LogHandler.Log" (switch 'debug' with 'LogHandler')
+    [System.Diagnostics.Conditional("UNITY_EDITOR"), HideInCallstack]
     public static void Log(object message, Object context = null, [CallerFilePath] string file = "")
-    {
-        // GET THE NAME OF THE CLASS THAT THE LOG IS BEING CALLED FROM.
-        var className = Path.GetFileNameWithoutExtension(file);
+        => Debug.Log($"{GetTag(file)} {message}", context);
 
-        //assign determenistic color
-        var color = GetColor(className);
+    [HideInCallstack]
+    public static void LogWarning(object message, Object context = null, [CallerFilePath] string file = "")
+        => Debug.LogWarning($"{GetTag(file)} {message}", context);
 
-        //add this custom color coded tag to any debug log
-        Debug.Log($"<color=#{GetColor(className)}><b>[{className}]</b></color> {message}", context);
-    }
-
-    public static void LogWarning(object message, [CallerFilePath] string file = "")
-    {
-        // GET THE NAME OF THE CLASS THAT THE LOG IS BEING CALLED FROM.
-        var className = Path.GetFileNameWithoutExtension(file);
-
-        //assign determenistic color
-        var color = GetColor(className);
-
-        //add this custom color coded tag to any debug log
-        Debug.LogWarning($"<color=#{color}><b>[{className}]</b></color> {message}");
-    }
-
-    public static void LogError(object message, [CallerFilePath] string file = "")
-    {
-        // GET THE NAME OF THE CLASS THAT THE LOG IS BEING CALLED FROM.
-        var className = Path.GetFileNameWithoutExtension(file);
-
-        //assign determenistic color
-        var color = GetColor(className);
-
-        //add this custom color coded tag to any debug log
-        Debug.LogError($"<color=#{color}><b>[{className}]</b></color> {message}");
-    }
+    [HideInCallstack]
+    public static void LogError(object message, Object context = null, [CallerFilePath] string file = "")
+        => Debug.LogError($"{GetTag(file)} {message}", context);
 }
